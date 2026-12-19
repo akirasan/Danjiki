@@ -2,7 +2,22 @@
 
 App Android minimalista y **100 % open source** para el seguimiento de ayuno intermitente.
 
+![Danjiki - Capturas principales](docs/screenshots/hero.png)
+
 > **Privacidad por diseño:** sin anuncios, sin cuentas, sin rastreadores y **sin permiso de `INTERNET`**. Todo tu historial de ayunos se guarda exclusivamente en tu dispositivo.
+
+## Capturas
+
+<p align="center">
+  <img src="docs/screenshots/timer-dark.png" width="23%" alt="Temporizador modo oscuro" />
+  <img src="docs/screenshots/timer-light-ascii.png" width="23%" alt="Temporizador modo claro con trama ASCII" />
+  <img src="docs/screenshots/metabolic-phases.png" width="23%" alt="Fases metabólicas" />
+  <img src="docs/screenshots/history-stats.png" width="23%" alt="Historial y estadísticas" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/settings-styles.png" width="23%" alt="Estilos de anillo y personalización" />
+  <img src="docs/screenshots/about-privacy.png" width="23%" alt="Privacidad y código abierto" />
+</p>
 
 ## Características principales
 
