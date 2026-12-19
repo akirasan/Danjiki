@@ -79,7 +79,7 @@ No solicita permiso de `INTERNET` ni incluye SDKs de analítica o publicidad.
 
 ## Autor
 
-Creada por **Jorge Pérez (`akirasan`)**:
+Creada por **Jorge (`akirasan`)**:
 
 - Blog: [akirasan.es](https://akirasan.es)
 - X: [@akirasan](https://x.com/akirasan)
