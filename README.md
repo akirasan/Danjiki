@@ -6,17 +6,21 @@ App Android minimalista y **100 % open source** para el seguimiento de ayuno int
 
 > **Privacidad por diseño:** sin anuncios, sin cuentas, sin rastreadores y **sin permiso de `INTERNET`**. Todo tu historial de ayunos se guarda exclusivamente en tu dispositivo.
 
+## Descarga rápida (APK lista para instalar)
+
+Si no quieres compilar desde Android Studio, puedes descargar el archivo `.apk` optimizado directamente desde la última release:
+
+- **[Descargar Danjiki v1.0.0 (.apk · 3,7 MB)](https://github.com/akirasan/Danjiki/releases/latest)** *(requiere Android 13 / API 33 o superior)*.
+
 ## Capturas
 
 <p align="center">
-  <img src="docs/screenshots/timer-dark.png" width="23%" alt="Temporizador modo oscuro" />
-  <img src="docs/screenshots/timer-light-ascii.png" width="23%" alt="Temporizador modo claro con trama ASCII" />
-  <img src="docs/screenshots/metabolic-phases.png" width="23%" alt="Fases metabólicas" />
-  <img src="docs/screenshots/history-stats.png" width="23%" alt="Historial y estadísticas" />
+  <img src="docs/screenshots/showcase-01-timer.webp" width="49%" alt="Temporizador modo oscuro Zen y modo claro Trama ASCII" />
+  <img src="docs/screenshots/showcase-02-phases.webp" width="49%" alt="Fases metabólicas y privacidad" />
 </p>
 <p align="center">
-  <img src="docs/screenshots/settings-styles.png" width="23%" alt="Estilos de anillo y personalización" />
-  <img src="docs/screenshots/about-privacy.png" width="23%" alt="Privacidad y código abierto" />
+  <img src="docs/screenshots/showcase-03-history.webp" width="49%" alt="Estadísticas, gráfica semanal e historial JSON" />
+  <img src="docs/screenshots/showcase-04-settings.webp" width="49%" alt="Personalización y estilos de anillo" />
 </p>
 
 ## Características principales
