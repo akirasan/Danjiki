@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Danjiki</string>
+    <string name="widget_name">Danjiki · Ayuno</string>
+    <string name="widget_description">Muestra de forma minimalista el estado de tu ayuno, el tiempo transcurrido y tu fase metabólica actual.</string>
+    <string name="widget_preview_status">AYUNANDO</string>
+    <string name="widget_preview_goal">Meta 16h · 88%</string>
+    <string name="widget_preview_elapsed">14:12:08</string>
+    <string name="widget_preview_end">Fin 14:00</string>
+    <string name="widget_preview_phase">Fase · Quema de grasas</string>
+    <string name="widget_preview_next">Sig. 16h</string>
+</resources>

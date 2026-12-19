@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Arco: de las 12 a las 3 en punto -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54,26.8 A 27.2,27.2 0 0,1 81.2,54"
+        android:strokeWidth="3.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Cuenco: silueta con la boca hueca -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 37.8,49.4
+                          A 16.2,5.1 0 0,1 70.2,49.4
+                          C 70.2,58.1 63.1,65.5 54,65.5
+                          C 44.9,65.5 37.8,58.1 37.8,49.4 Z
+                          M 40.05,49.4
+                          A 13.95,3 0 0,0 67.95,49.4
+                          A 13.95,3 0 0,0 40.05,49.4 Z" />
+
+    <!-- Base separada del cuenco por un hueco fino -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 46.8,65.9
+                          Q 54,67.1 61.2,65.9
+                          L 61.2,67.4
+                          A 7.2,1.8 0 0,1 46.8,67.4 Z" />
+</vector>
+
